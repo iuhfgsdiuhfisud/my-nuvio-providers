@@ -1,0 +1,27 @@
+﻿{
+  "id": "nvmindl-repo",
+  "name": "nvmindl repo",
+  "version": "1.0.14",
+  "scrapers": [
+    {
+      "id": "Cineby",
+      "name": "Cineby",
+      "filename": "providers/cineby.js"
+    },
+    {
+      "id": "Kirmzi",
+      "name": "Kirmzi",
+      "filename": "providers/kirmzi.js"
+    },
+    {
+      "id": "AnimeCloud",
+      "name": "AnimeCloud",
+      "filename": "providers/animecloud.js"
+    },
+    {
+      "id": "FaselHD",
+      "name": "FaselHD",
+      "filename": "providers/faselhd.js"
+    }
+  ]
+}
